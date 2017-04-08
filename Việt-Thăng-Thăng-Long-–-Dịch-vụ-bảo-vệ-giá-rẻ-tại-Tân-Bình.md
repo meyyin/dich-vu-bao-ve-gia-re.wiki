@@ -38,8 +38,8 @@ Ghi chú / Note : Giá trên chưa bao gồm 10% VAT
 + Toàn bộ đồng phục, công cụ hỗ trợ phục vụ cho công tác bảo vệ do Công Ty CP DV Bảo Vệ Việt Thăng Long chịu trách nhiệm.
 + 01 chỉ huy trưởng mục tiêu và lực lượng cơ động thường xuyên kiểm tra, kiểm soát, hỗ trợ.
 
-                          ![http://i.imgur.com/Y06i5Ht.jpg](http://i.imgur.com/Y06i5Ht.jpg)
-
+                     
+![http://i.imgur.com/nJyjMjG.jpg](http://i.imgur.com/nJyjMjG.jpg)
 Khi nhận mục tiêu chúng tôi luôn tạo mối quan hệ tốt với các cơ quan chức năng, và chính quyền địa phương sở tại. Liên hệ khi cần thiết.
 
 Công tác PCCC được đặt lên hàng đầu, yêu cầu kiểm tra hệ thống PCCC hàng ngày, nhằm ngăn ngừa, hạn chế đến mức thấp nhất rủi ro có thể xảy ra. 
