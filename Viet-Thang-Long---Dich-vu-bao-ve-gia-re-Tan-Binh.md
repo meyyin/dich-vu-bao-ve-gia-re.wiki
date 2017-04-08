@@ -72,6 +72,6 @@ Liên hệ với [Bao ve Ngay va Dem tai HCM](https://www.facebook.com/congtydic
 
 + Email: vietthanglong.2010@gmail.com
 
-+ Địa chỉ số 70 đường 12 phường 11 gò vấp, HCM.
+
 
 
