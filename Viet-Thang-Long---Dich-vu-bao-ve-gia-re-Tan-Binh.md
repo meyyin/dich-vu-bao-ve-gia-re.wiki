@@ -29,6 +29,16 @@ Giá thành Dịch Vụ luôn là vách ngăn chúng ta hợp tác ?
 
 Thấu hiểu những khó khăn trăn trở quý khách hàng công ty [Bao ve chuyen nghiep tai TPHCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/) chúng tôi cung cấp bảng báo giá cạnh tranh. Chúng tôi thừa nhận đây  không phải là bảng báo giá thấp nhất hiện nay nhưng chúng tôi cam kết chất lượng dịch vụ tốt nhất mình cung cấp.
 
+
+
+
+
+![http://i.imgur.com/nJyjMjG.jpg](http://i.imgur.com/nJyjMjG.jpg)
+
+
+
+
+
 Giá dịch vụ bảo vệ phụ thuộc vào nhiều yếu tố :
 
 + Số lượng mục tiêu: 01
@@ -40,10 +50,6 @@ Ghi chú / Note : Giá trên chưa bao gồm 10% VAT
 
 + Toàn bộ đồng phục, công cụ hỗ trợ phục vụ cho công tác bảo vệ do Công Ty CP DV Bảo Vệ Việt Thăng Long chịu trách nhiệm.
 + 01 chỉ huy trưởng mục tiêu và lực lượng cơ động thường xuyên kiểm tra, kiểm soát, hỗ trợ.
-
-                     
-![http://i.imgur.com/nJyjMjG.jpg](http://i.imgur.com/nJyjMjG.jpg)
-
 
 
 Khi nhận mục tiêu chúng tôi luôn tạo mối quan hệ tốt với các cơ quan chức năng, và chính quyền địa phương sở tại. Liên hệ khi cần thiết.
