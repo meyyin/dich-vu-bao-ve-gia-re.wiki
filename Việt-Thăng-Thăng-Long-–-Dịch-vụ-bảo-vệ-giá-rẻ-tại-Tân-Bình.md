@@ -9,7 +9,7 @@ Cầm tiền bỏ trong két hay đốt tiền vào những thứ không cần t
 + Quý vị là doanh nghiệp mới thành lập, muốn thuê Dịch Vụ Bảo Vệ với chi phí không cao?
 + Quý vị  đã có nhà cung cấp Dịch Vụ Bảo Vệ tuy nhiên, Quý vị  muốn cắt giảm chi phí mà vẫn muốn chất lượng hiệu quả ?
 
-                                ![Dịch vụ bảo vệ Việt Thăng Long](http://i.imgur.com/nJyjMjG.jpg)
+                                ![](http://i.imgur.com/Y06i5Ht.jpg)
 
 Công ty bảo vệ Việt Thăng Long đặt lợi ích khách hàng lên hàng đầu, cam kết cung cấp dịch vụ chất lượng tốt nhất.
 Hợp Tác với chúng Tôi
