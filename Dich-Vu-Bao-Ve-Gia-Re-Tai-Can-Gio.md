@@ -2,7 +2,7 @@
 
 Chúng tôi thấu hiểu rằng quý khách hàng hoài nghi về dịch vụ bảo vệ giá rẻ không biết dịch vụ đảm bảo chất lượng không,  nưng lực làm việc nhân viên thế nào. Hiện nay có nhiều công ty bảo vệ cung cấp bảng báo giá rẻ. Vậy làm thế nào để nhận biết dịch vụ bảo vệ chất lượng nhưng vẫn đảm bảo giá cả không quá cao.
 
-                                                      ![](http://imgur.com/nJyjMjG)
+                                   ![](http://i.imgur.com/nJyjMjG.jpg)
 
 Để cung cấp bảng giá dịch vụ ưu đãi chúng tôi nghiên cứu nhiều giải pháp, tích hợp đồng bộ nhiều yếu tố. Rút gọn cơ cấu quản lý, tinh gọn bộ máy nhân sự. 
 
@@ -26,8 +26,8 @@ Xây dựng mối quan hệ tốt với chính quền địa phương nơi tiế
 Ban lãnh đạo: Quy tụ từ nhiều ngành nghề khác nhau nhưng có lợi thế kinh nghiệm làm việc trong lĩnh vụ bảo vệ an ninh.
 Những cá nhân tâm huyết, yêu nghề sẵn sàng gắn bó với nghề. Tinh thần cống hiến sáng tạo chèo lái con thuyền Việt Thăng Long tới ngày hôm nay.
 
-                                                                ![](http://imgur.com/gZQND4V)
-
+                                                            
+![](http://i.imgur.com/Y06i5Ht.jpg)
 
 Ban cố vấn:  những cán bộ cấp cao ngành an ninh đã nghỉ hưu. Những chỉ dẫn, góp ý từ chuyên gia luôn là thước vàng trong công việc.
 
