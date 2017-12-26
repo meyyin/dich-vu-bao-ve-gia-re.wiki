@@ -9,7 +9,7 @@ với **[Dịch vụ an ninh TPHCM](https://github.com/meyyin/Bao-ve-Viet-thang-
 Xây dựng kế hoạch, thiết lập phương án bảo vệ hợp lý, phù hợp với tình hình thực tế, tiêu chuẩn cần thiết đối với mục tiêu cụ thể.
 
 
-![Bao ve chuyen nghiep - hung thang long](https://imgur.com/w5qTTB2)
+
 
 
 
@@ -43,7 +43,6 @@ Bảo vệ tài sản cố định: công ty, nhà kho, kho bàng, bến bãi, t
 + Báo cáo thường xuyên về ban chỉ huy, đội cơ động.
 
 
-![Bao ve chuyen nghiep HCM - hung thang long](https://imgur.com/bKNLBuR)
 
 
 Bảo vệ tài sản di động gồm yếu nhân như ca sĩ, người nổi tiếng, ban lãnh đạo tập đoàn lớn, nguyên thủ quốc gia…….áp tải tiền, áp tải hàng hóa di chuyển hay bảo vệ mục tiêu di động có giá trị khác.
