@@ -15,7 +15,7 @@ Cầm tiền bỏ trong két hay đốt tiền vào những thứ không cần t
 Công ty bảo vệ Hùng Thăng Long đặt lợi ích khách hàng lên hàng đầu, cam kết cung cấp dịch vụ chất lượng tốt nhất.
 Hợp Tác với chúng Tôi
 
-Chúng tôi **Dich vu an ninh tai HCM** luôn lắng nghe thấu hiểu từng mong muốn, nhu cầu  của quý khách hàng. Luôn đáp ứng tối đa nhu cầu, tâm tư khách hàng nhắn gửi.
+Chúng tôi **[Dich vu an ninh tai HCM](https://github.com/meyyin/dich-vu-bao-ve-gia-re/wiki/Nen-Hay-Khong-Nen-Chon-Dich-Vu-Bao-Ve-Gia-Re-Hien-Nay-%3F)** luôn lắng nghe thấu hiểu từng mong muốn, nhu cầu  của quý khách hàng. Luôn đáp ứng tối đa nhu cầu, tâm tư khách hàng nhắn gửi.
 
 Hoạt động chủ yếu trong lĩnh vực cung cấp dịch vụ bảo vệ chuyên nghiệp, thái độ làm việc toàn thể nhân viên tốt, phục vụ tận tình, cư xử nhã nhặn, lịch sự , phong cách làm việc chuyên nghiệp, Thái độ làm việc tốt, phong cách chuyên nghiệp chắc chắn sẽ đem lại sự hài lòng và thỏa mãn nhu cầu của quý khách hàng.
 
@@ -25,7 +25,7 @@ Tính chất bắt buộc công việc cũng như yêu cầu thực tế đề r
 
 Giá thành Dịch Vụ luôn là vách ngăn chúng ta hợp tác ?
 
-Thấu hiểu những khó khăn trăn trở quý khách hàng **công ty Bao ve chuyen nghiep tai TPHCM** chúng tôi cung cấp bảng báo giá cạnh tranh. Chúng tôi thừa nhận đây  không phải là bảng báo giá thấp nhất hiện nay nhưng chúng tôi cam kết chất lượng dịch vụ tốt nhất mình cung cấp.
+Thấu hiểu những khó khăn trăn trở quý khách hàng **[công ty Bao ve chuyen nghiep tai TPHCM](https://github.com/meyyin/Bao-ve-Viet-thang-long/wiki/Ban-huong-loi-gi-khi-su-dung-dich-vu-bao-ve-Hung-Thang-Long)** chúng tôi cung cấp bảng báo giá cạnh tranh. Chúng tôi thừa nhận đây  không phải là bảng báo giá thấp nhất hiện nay nhưng chúng tôi cam kết chất lượng dịch vụ tốt nhất mình cung cấp.
 
 
 Giá dịch vụ bảo vệ phụ thuộc vào nhiều yếu tố :
@@ -52,7 +52,7 @@ Nhân viên bảo vệ Hùng Thăng Long luôn chấp hành tốt nội qui, quy
 
 HỢP TÁC VỚI CHÚNG TÔI
 
-Liên hệ với **Bao ve Ngay va Dem tai HCM** để nhận được hỗ trợ tư vấn nhanh nhất.
+Liên hệ với **[Bao ve Ngay va Dem tai HCM](https://github.com/meyyin/Bao-ve-Viet-thang-long/wiki/Lam-the-nao-lua-chon-bao-gia-dich-vu-bao-ve-chat-luong-hien-nay-%3F)** để nhận được hỗ trợ tư vấn nhanh nhất.
 
 
 
