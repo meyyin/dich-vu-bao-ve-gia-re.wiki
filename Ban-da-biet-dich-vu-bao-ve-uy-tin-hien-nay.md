@@ -8,6 +8,11 @@ với **[Dịch vụ an ninh TPHCM](https://github.com/meyyin/Bao-ve-Viet-thang-
 
 Xây dựng kế hoạch, thiết lập phương án bảo vệ hợp lý, phù hợp với tình hình thực tế, tiêu chuẩn cần thiết đối với mục tiêu cụ thể.
 
+
+![Bao ve chuyen nghiep - hung thang long](https://imgur.com/w5qTTB2)
+
+
+
 Xây dựng hình ảnh công ty chuyên nghiệp, năng động sáng tạo, tạo mội trường cạnh tranh lành mạnh công bằng toàn công ty. 
 Rèn luyện phấn đấu không ngừng nâng cao năng lực, nghiệp vụ chuyên môn toàn đơn vị, tập trung phát triển giá trị thương hiệu Việt Thăng Long toàn diện. Chúng tôi luôn tự hào về thành tích đã đạt được, cam kết phát huy tối đa sáng tạo, trách nhiệm để đáp ứng yêu cầu ngày càng cao của khách hàng trong và ngoài nước.
 
@@ -36,6 +41,10 @@ Bảo vệ tài sản cố định: công ty, nhà kho, kho bàng, bến bãi, t
 + Cảnh giác đề phòng những trường hợp có ý đồ xấu.
 + Ngăn chặn kịp thời tình huống xấu, sự cố không mong muốn xảy ra.
 + Báo cáo thường xuyên về ban chỉ huy, đội cơ động.
+
+
+![Bao ve chuyen nghiep HCM - hung thang long](https://imgur.com/bKNLBuR)
+
 
 Bảo vệ tài sản di động gồm yếu nhân như ca sĩ, người nổi tiếng, ban lãnh đạo tập đoàn lớn, nguyên thủ quốc gia…….áp tải tiền, áp tải hàng hóa di chuyển hay bảo vệ mục tiêu di động có giá trị khác.
 
