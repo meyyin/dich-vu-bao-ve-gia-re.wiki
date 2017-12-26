@@ -1,8 +1,7 @@
-**[Dịch vụ an ninh tại HCM](https://www.facebook.com/congtybaovedichvuanninh/)** chuyên cung cấp dịch vụ bảo vệ giá rẻ chất lượng cao, phù hợp với nhu cầu doanh nghiệp mới khỏi nghiệp, doanh nghiệp tiết kiệm chi phí. Chúng tôi không cam kết dịch vụ bảo vệ giá rẻ nhất hiện nay. Về trách nhiệm, năng lực làm việc chúng tôi hoàn toàn cam kết đến cùng với quý khách hàng.
+**Dịch vụ an ninh tại HCM** chuyên cung cấp dịch vụ bảo vệ giá rẻ chất lượng cao, phù hợp với nhu cầu doanh nghiệp mới khỏi nghiệp, doanh nghiệp tiết kiệm chi phí. Chúng tôi không cam kết dịch vụ bảo vệ giá rẻ nhất hiện nay. Về trách nhiệm, năng lực làm việc chúng tôi hoàn toàn cam kết đến cùng với quý khách hàng.
 
 Chúng tôi thấu hiểu rằng quý khách hàng hoài nghi về dịch vụ bảo vệ giá rẻ không biết dịch vụ đảm bảo chất lượng không,  nưng lực làm việc nhân viên thế nào. Hiện nay có nhiều công ty bảo vệ cung cấp bảng báo giá rẻ. Vậy làm thế nào để nhận biết dịch vụ bảo vệ chất lượng nhưng vẫn đảm bảo giá cả không quá cao.
 
-![http://i.imgur.com/Y06i5Ht.jpg](http://i.imgur.com/Y06i5Ht.jpg)
 
 Để cung cấp bảng giá dịch vụ ưu đãi chúng tôi nghiên cứu nhiều giải pháp, tích hợp đồng bộ nhiều yếu tố. Rút gọn cơ cấu quản lý, tinh gọn bộ máy nhân sự. 
 
@@ -13,7 +12,7 @@ Nhân viên bảo vệ : được huấn luyện đào tạo giáo trình riêng
 Kỹ năng mềm là yếu tố vô cùng cần thiết mỗi nhân viên bảo vệ, hình ảnh công ty, giá trị công ty, chất lượng dịch vụ tốt hay không đều biểu hiện bên ngoài mỗi nhân viên. Thái độ đón tiếp khách hàng niềm nở, nhã nhặn lịch sự khéo léo.
 Nhân viên được tập huấn công tác PCCC. Sau khi nhận mục tiêu nhận bàn giao vị trí nhân viên thường xuyên kiểm tra hệ thống PCCC hàng ngày. Kiểm tra nếu gặp sự cố báo cáo cấp trên ngay.
 
-**[Bảo vệ chuyên nghiệp tại TPHCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/)** trainng kỹ năng võ thuật thành thục các thế võ tự vệ tấn công khả năng quan sát, áp chế tội phạm ngay khi cần thiết.
+**Bảo vệ chuyên nghiệp tại TPHCM** trainng kỹ năng võ thuật thành thục các thế võ tự vệ tấn công khả năng quan sát, áp chế tội phạm ngay khi cần thiết.
 
 Xây dựng mối quan hệ tốt với chính quền địa phương nơi tiếp nhận vị trí bảo vệ. 
 
@@ -26,9 +25,7 @@ Xây dựng mối quan hệ tốt với chính quền địa phương nơi tiế
 Ban lãnh đạo: Quy tụ từ nhiều ngành nghề khác nhau nhưng có lợi thế kinh nghiệm làm việc trong lĩnh vụ bảo vệ an ninh.
 Những cá nhân tâm huyết, yêu nghề sẵn sàng gắn bó với nghề. Tinh thần cống hiến sáng tạo chèo lái con thuyền Việt Thăng Long tới ngày hôm nay.
 
-                                                            
-![http://i.imgur.com/nJyjMjG.jpg](http://i.imgur.com/nJyjMjG.jpg)
-
+                         
 Ban cố vấn:  những cán bộ cấp cao ngành an ninh đã nghỉ hưu. Những chỉ dẫn, góp ý từ chuyên gia luôn là thước vàng trong công việc.
 
 Về Trang Thiết bị :
@@ -37,7 +34,7 @@ Về Trang Thiết bị :
 + Công cụ hỗ trợ nghiệp vụ ( xe áp tải, gậy, áo chống đạn…….)
 + dụng cụ chuyên dụng được cấp phép cơ quan chức năng.
 
-**[Bảo vệ ngày và đêm tại HCM](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)** Quý khách hàng có nhiều vấn đề bận tâm. Nhiều khó khăn cần phải giải quyết ngay. Công ty chúng tôi sinh ra hỗ trợ khách hàng tình hình an ninh. Tránh sự cố không mong muốn, đáng tiếc xảy ra. Quý khách hàng tập trung xây dựng chiến lược kinh doanh. 
+**Bảo vệ ngày và đêm tại HCM** Quý khách hàng có nhiều vấn đề bận tâm. Nhiều khó khăn cần phải giải quyết ngay. Công ty chúng tôi sinh ra hỗ trợ khách hàng tình hình an ninh. Tránh sự cố không mong muốn, đáng tiếc xảy ra. Quý khách hàng tập trung xây dựng chiến lược kinh doanh. 
 
 Quý khách hàng cần giải pháp bảo vệ liên hệ với chúng tôi nhận thêm nhiều ưu đãi.
 Chúng tôi hân hạnh phục vụ quý khách hàng sớm hơn. 
