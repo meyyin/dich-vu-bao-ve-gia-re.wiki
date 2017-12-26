@@ -7,7 +7,7 @@ Tầm nhìn : Toàn bộ ban lãnh đạo nhân viên công ty phấn đấu tr�
 
 Sứ Mệnh : công ty được dẫn dắt bởi ban lãnh đạo, cán bộ thâm niên trong ngành bảo vệ An ninh, bảo đảm an toàn tài sản, an toàn về người .... 
 
-**Dịch vụ an ninh TPHCM** Công tác tổ chức lực lượng nhân sự, huấn luyện cơ bản nhân viên, đào tạo nghiệp vụ chuyên sâu hàng tháng, hàng quý. 
+với **Dịch vụ an ninh TPHCM** Công tác tổ chức lực lượng nhân sự, huấn luyện cơ bản nhân viên, đào tạo nghiệp vụ chuyên sâu hàng tháng, hàng quý. 
 
 Xây dựng kế hoạch, thiết lập phương án bảo vệ hợp lý, phù hợp với tình hình thực tế, tiêu chuẩn cần thiết đối với mục tiêu cụ thể.
 
