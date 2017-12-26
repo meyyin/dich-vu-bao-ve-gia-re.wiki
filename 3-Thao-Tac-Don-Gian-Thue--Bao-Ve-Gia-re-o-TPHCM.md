@@ -1,8 +1,6 @@
 
-![](http://i.imgur.com/nJyjMjG.jpg)
 
-
-Trong lúc bạn nhâm nhi từng chữ của bài viết này, bạn sẽ bất ngờ thấy thú vị [Dịch vụ an ninh TPHCM](https://www.facebook.com/congtybaovedichvuanninh/) đưa bảng báo giá ưu đãi cực sốc giúp tiết kiệm chi phí duy trì hoạt động đội ngũ bảo vệ chuyên nghiệp, giúp tình hình tại đơn vị an ninh an toàn 24h. Khách hàng có nhân sự chất lượng tốt hiện nay nhưng chi phí không quá cao.
+Trong lúc bạn nhâm nhi từng chữ của bài viết này, bạn sẽ bất ngờ thấy thú vị [Dịch vụ an ninh TPHCM]đưa bảng báo giá ưu đãi cực sốc giúp tiết kiệm chi phí duy trì hoạt động đội ngũ bảo vệ chuyên nghiệp, giúp tình hình tại đơn vị an ninh an toàn 24h. Khách hàng có nhân sự chất lượng tốt hiện nay nhưng chi phí không quá cao.
 
 Chẳng phải sẽ rất tuyệt nếu như Hàng tháng công ty tiết kiệm một khoản kha khá. Để dành chi tiêu cho mở rộng danh sách khách hàng, hay tái đầu tư vào giá trị cốt lõi doanh nghiệp. Như vậy công ty tạo nhiều lợi nhuận hơn.
 
@@ -12,7 +10,7 @@ Từng chút từng chút một, Quý khách hàng sẽ nhận thấy phân vân
 
 Quý khách hàng sẽ rất quan tâm đến tốc độ thông tin tính bằng giây tìm một công ty bảo vệ không khó, nhưng làm thế nào tìm được đơn vị cung cấp dịch vụ bảo vệ chất lượng, giá cạnh tranh trên thị trường, cam kết làm hơn những gì khách hàng yêu cầu lại không hề đơn giản. 
 
-Hợp tác với [Bảo vệ chuyên nghiệp TPHCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/) quý khách hàng luôn yên tâm về tình hình an ninh, an toàn tại đơn vị, không lo lắng mất nhiều thời gian vào việc không sinh nhiều giá trị.
+Hợp tác với [Bảo vệ chuyên nghiệp TPHCM]quý khách hàng luôn yên tâm về tình hình an ninh, an toàn tại đơn vị, không lo lắng mất nhiều thời gian vào việc không sinh nhiều giá trị.
 
 Chẳng phải sẽ rất tuyệt nếu như trước khi hợp tác với chúng tôi quý khách hàng còn việc quan trọng hơn đó là tìm hiểu thêm thông tin về những khách hàng đã sử dụng dịch vụ và họ cảm nhận đánh giá như thế nào ?
 
@@ -26,7 +24,7 @@ Hiện tại công ty có nhiều phương án hỗ trợ an ninh phù hợp v�
 
 **Bước 2. Liên hệ **
 
-**[Bảo vệ ngày và đêm HCM](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)** tiếp nhận thông tin khách hàng 1 -2 ngày sau đó trưởng phòng nghiệp vụ khảo sát thực tế mục tiêu. Xây dựng phương án bảo vệ mục tiêu cụ thể, chi tiết. phương án kiểm tra đánh giá, kiểm duyệt bởi ban cố vấn dày dạn kinh nghiệm trước khi gửi tới khách hàng. Qua trình từ khi khách hàng liên hệ tới khi triển khai lực lượng bảo vệ mục tiêu khoảng chưa tới 1 tuần.
+**[Bảo vệ ngày và đêm HCM]** tiếp nhận thông tin khách hàng 1 -2 ngày sau đó trưởng phòng nghiệp vụ khảo sát thực tế mục tiêu. Xây dựng phương án bảo vệ mục tiêu cụ thể, chi tiết. phương án kiểm tra đánh giá, kiểm duyệt bởi ban cố vấn dày dạn kinh nghiệm trước khi gửi tới khách hàng. Qua trình từ khi khách hàng liên hệ tới khi triển khai lực lượng bảo vệ mục tiêu khoảng chưa tới 1 tuần.
 
 Khách hàng xem xét đánh giá, yêu cầu bổ xung những khu vực, vị trí được coi là không an toàn. Chúng tôi tiếp nhận, điều chỉnh kế hoạch phù hợp hơn với tình hình thực tế. Tất cả nhằm bảo đảm an ninh tốt nhất.
 
@@ -38,9 +36,6 @@ Khách hàng xem xét đánh giá, yêu cầu bổ xung những khu vực, vị 
 
 Thông thường công ty chúng tôi ký hợp đồng trực tiếp với khách hàng sau khi trình bày phương án bảo vệ mục tiêu.
 Quý khách hàng tham khảo thêm bảng báo giá bảo vệ giá rẻ ở TPHCM
-
-
-![Bảng báo giá bảo vệ giá rẻ](http://i.imgur.com/zwVYjMa.png)
 
 
 + Khách hàng không chịu thêm chi phí.
