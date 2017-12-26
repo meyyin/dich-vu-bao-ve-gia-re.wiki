@@ -1,4 +1,6 @@
 
+# **Cung cấp dịch vụ bảo vệ giá rẻ **
+
 Chúng tôi **[Dịch vụ an ninh tại HCM](https://github.com/meyyin/dich-vu-bao-ve-gia-re/wiki/Nen-Hay-Khong-Nen-Chon-Dich-Vu-Bao-Ve-Gia-Re-Hien-Nay-%3F)** chuyên cung cấp dịch vụ bảo vệ giá rẻ chất lượng cao, phù hợp với nhu cầu doanh nghiệp mới khỏi nghiệp, doanh nghiệp tiết kiệm chi phí. Chúng tôi không cam kết dịch vụ bảo vệ giá rẻ nhất hiện nay. Về trách nhiệm, năng lực làm việc chúng tôi hoàn toàn cam kết đến cùng với quý khách hàng.
 
 Chúng tôi thấu hiểu rằng quý khách hàng hoài nghi về dịch vụ bảo vệ giá rẻ không biết dịch vụ đảm bảo chất lượng không,  nưng lực làm việc nhân viên thế nào. Hiện nay có nhiều công ty bảo vệ cung cấp bảng báo giá rẻ. Vậy làm thế nào để nhận biết dịch vụ bảo vệ chất lượng nhưng vẫn đảm bảo giá cả không quá cao.
@@ -22,6 +24,8 @@ Xây dựng mối quan hệ tốt với chính quền địa phương nơi tiế
 + Sẵn sang hỗ trợ ngay khi gặp tình huống khẩn cấp.
 + Tiếp nhận thông tin phản hồi từ khách hàng, nhắc nhở động viên nhân viên.
 + Báo cáo tình hình công việc lên cấp trên.
+
+## **Chất lượng dịch vụ của chúng tôi**
 
 Ban lãnh đạo: Quy tụ từ nhiều ngành nghề khác nhau nhưng có lợi thế kinh nghiệm làm việc trong lĩnh vụ bảo vệ an ninh.
 Những cá nhân tâm huyết, yêu nghề sẵn sàng gắn bó với nghề. Tinh thần cống hiến sáng tạo chèo lái con thuyền Việt Thăng Long tới ngày hôm nay.
