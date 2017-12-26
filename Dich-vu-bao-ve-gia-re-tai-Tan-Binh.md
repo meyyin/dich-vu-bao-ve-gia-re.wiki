@@ -1,4 +1,3 @@
-Việt Thăng Thăng Long – Dịch vụ bảo vệ giá rẻ tại Tân Bình
 
 
 Quý khách hàng đang Cầm Tiền Hay Đốt Tiền ?
@@ -9,15 +8,14 @@ Cầm tiền bỏ trong két hay đốt tiền vào những thứ không cần t
 + Quý vị là doanh nghiệp mới thành lập, muốn thuê Dịch Vụ Bảo Vệ với chi phí không cao?
 + Quý vị  đã có nhà cung cấp Dịch Vụ Bảo Vệ tuy nhiên, Quý vị  muốn cắt giảm chi phí mà vẫn muốn chất lượng hiệu quả ?
 
-                              
-![http://i.imgur.com/Y06i5Ht.jpg](http://i.imgur.com/Y06i5Ht.jpg)
+                           
 
 
 
-Công ty bảo vệ Việt Thăng Long đặt lợi ích khách hàng lên hàng đầu, cam kết cung cấp dịch vụ chất lượng tốt nhất.
+Công ty bảo vệ Hùng Thăng Long đặt lợi ích khách hàng lên hàng đầu, cam kết cung cấp dịch vụ chất lượng tốt nhất.
 Hợp Tác với chúng Tôi
 
-Chúng tôi [Dich vu an ninh tai HCM](https://www.facebook.com/congtybaovedichvuanninh/)  luôn lắng nghe thấu hiểu từng mong muốn, nhu cầu  của quý khách hàng. Luôn đáp ứng tối đa nhu cầu, tâm tư khách hàng nhắn gửi.
+Chúng tôi **Dich vu an ninh tai HCM** luôn lắng nghe thấu hiểu từng mong muốn, nhu cầu  của quý khách hàng. Luôn đáp ứng tối đa nhu cầu, tâm tư khách hàng nhắn gửi.
 
 Hoạt động chủ yếu trong lĩnh vực cung cấp dịch vụ bảo vệ chuyên nghiệp, thái độ làm việc toàn thể nhân viên tốt, phục vụ tận tình, cư xử nhã nhặn, lịch sự , phong cách làm việc chuyên nghiệp, Thái độ làm việc tốt, phong cách chuyên nghiệp chắc chắn sẽ đem lại sự hài lòng và thỏa mãn nhu cầu của quý khách hàng.
 
@@ -27,16 +25,7 @@ Tính chất bắt buộc công việc cũng như yêu cầu thực tế đề r
 
 Giá thành Dịch Vụ luôn là vách ngăn chúng ta hợp tác ?
 
-Thấu hiểu những khó khăn trăn trở quý khách hàng công ty [Bao ve chuyen nghiep tai TPHCM](https://www.facebook.com/congtydichvubaovechuyennghieptphcm/) chúng tôi cung cấp bảng báo giá cạnh tranh. Chúng tôi thừa nhận đây  không phải là bảng báo giá thấp nhất hiện nay nhưng chúng tôi cam kết chất lượng dịch vụ tốt nhất mình cung cấp.
-
-
-
-
-
-![http://i.imgur.com/nJyjMjG.jpg](http://i.imgur.com/nJyjMjG.jpg)
-
-
-
+Thấu hiểu những khó khăn trăn trở quý khách hàng **công ty Bao ve chuyen nghiep tai TPHCM **chúng tôi cung cấp bảng báo giá cạnh tranh. Chúng tôi thừa nhận đây  không phải là bảng báo giá thấp nhất hiện nay nhưng chúng tôi cam kết chất lượng dịch vụ tốt nhất mình cung cấp.
 
 
 Giá dịch vụ bảo vệ phụ thuộc vào nhiều yếu tố :
@@ -48,7 +37,7 @@ Giá dịch vụ bảo vệ phụ thuộc vào nhiều yếu tố :
 
 Ghi chú / Note : Giá trên chưa bao gồm 10% VAT
 
-+ Toàn bộ đồng phục, công cụ hỗ trợ phục vụ cho công tác bảo vệ do Công Ty CP DV Bảo Vệ Việt Thăng Long chịu trách nhiệm.
++ Toàn bộ đồng phục, công cụ hỗ trợ phục vụ cho công tác bảo vệ do Công Ty CP DV Bảo Vệ Hùng Thăng Long chịu trách nhiệm.
 + 01 chỉ huy trưởng mục tiêu và lực lượng cơ động thường xuyên kiểm tra, kiểm soát, hỗ trợ.
 
 
@@ -63,14 +52,8 @@ Nhân viên bảo vệ Việt Thăng Long luôn chấp hành tốt nội qui, qu
 
 HỢP TÁC VỚI CHÚNG TÔI
 
-Liên hệ với [Bao ve Ngay va Dem tai HCM](https://www.facebook.com/congtydichvubaovengayvademuytintotnhattaitphcm/)
+Liên hệ với Bao ve Ngay va Dem tai HCM để nhận được hỗ trợ tư vấn nhanh nhất.
 
-
-+ Hotline: 0969 284888 ( MR. Hiếu )
-
-+ Điện thoại: 0862.56.1111 – 0862.57.1111
-
-+ Email: vietthanglong.2010@gmail.com
 
 
 
