@@ -25,7 +25,7 @@ Tính chất bắt buộc công việc cũng như yêu cầu thực tế đề r
 
 Giá thành Dịch Vụ luôn là vách ngăn chúng ta hợp tác ?
 
-Thấu hiểu những khó khăn trăn trở quý khách hàng **công ty Bao ve chuyen nghiep tai TPHCM **chúng tôi cung cấp bảng báo giá cạnh tranh. Chúng tôi thừa nhận đây  không phải là bảng báo giá thấp nhất hiện nay nhưng chúng tôi cam kết chất lượng dịch vụ tốt nhất mình cung cấp.
+Thấu hiểu những khó khăn trăn trở quý khách hàng **công ty Bao ve chuyen nghiep tai TPHCM** chúng tôi cung cấp bảng báo giá cạnh tranh. Chúng tôi thừa nhận đây  không phải là bảng báo giá thấp nhất hiện nay nhưng chúng tôi cam kết chất lượng dịch vụ tốt nhất mình cung cấp.
 
 
 Giá dịch vụ bảo vệ phụ thuộc vào nhiều yếu tố :
@@ -45,14 +45,14 @@ Khi nhận mục tiêu chúng tôi luôn tạo mối quan hệ tốt với các 
 
 Công tác PCCC được đặt lên hàng đầu, yêu cầu kiểm tra hệ thống PCCC hàng ngày, nhằm ngăn ngừa, hạn chế đến mức thấp nhất rủi ro có thể xảy ra. 
 
-Nhân viên bảo vệ Việt Thăng Long luôn chấp hành tốt nội qui, quy chế nơi làm việc, chúng tôi không can thiệp vào công viêc nội bộ công ty, doanh nghiệp quý khách hàng, khi nhân viên không tuân thủ yêu cầu tại đơn vị  quý khách có thể yêu cầu thay thế nhân viên khác ngay tức khắc.
+Nhân viên bảo vệ Hùng Thăng Long luôn chấp hành tốt nội qui, quy chế nơi làm việc, chúng tôi không can thiệp vào công viêc nội bộ công ty, doanh nghiệp quý khách hàng, khi nhân viên không tuân thủ yêu cầu tại đơn vị  quý khách có thể yêu cầu thay thế nhân viên khác ngay tức khắc.
 
 
 
 
 HỢP TÁC VỚI CHÚNG TÔI
 
-Liên hệ với Bao ve Ngay va Dem tai HCM để nhận được hỗ trợ tư vấn nhanh nhất.
+Liên hệ với **Bao ve Ngay va Dem tai HCM** để nhận được hỗ trợ tư vấn nhanh nhất.
 
 
 
